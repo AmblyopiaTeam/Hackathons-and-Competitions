@@ -1,5 +1,4 @@
 # Hackathons-and-Competitions
-# AmblyopiaTeam | Hackathons & Competitions
 
 An archive of AmblyopiaTeam's hackathon participations, achievements, and project submissions.
 
